@@ -1,3 +1,9 @@
+## [1.0.3](https://github.com/xxxR3Dxxx/R3D-PatchLab/compare/v1.0.2...v1.0.3) (2026-12-09)
+
+### 🚀 Updated App Support
+
+* add StandBy 2.4.2.587 support ([ce45c7f](https://github.com/xxxR3Dxxx/R3D-PatchLab/commit/ce45c7f0361909bb95e2a7dbebed55d4aa6032f6))
+
 ## [1.0.3-dev.1](https://github.com/xxxR3Dxxx/R3D-PatchLab/compare/v1.0.2...v1.0.3-dev.1) (2026-12-09)
 
 ### 🚀 Updated App Support
